@@ -121,8 +121,13 @@
               <span>SYSTEM DECISION</span>
               <p>The review loop resumes from its last checkpoint on any interruption, every agent runs on a cron schedule instead of manual triggers, and the briefing agent triages Gmail into five priority tiers before writing the daily digest.</p>
             </div>
-            <ul><li>Claude Agent SDK</li><li>Sub-agents</li><li>Cron</li><li>GitHub Actions</li></ul>
-            <a class="pin-link" href="https://github.com/Je-hye/my-ai-agents" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+            <div class="decision">
+              <span>REVIEW SKILLS</span>
+              <p>Two reusable skills sit alongside the agents. role-based-parallel-review dispatches 3–5 independent expert roles as parallel reviewers and surfaces where they disagree before synthesizing. logic-review audits a plan for internal consistency, hidden assumptions, and the strongest counter-arguments before I commit to it.</p>
+            </div>
+            <ul><li>Claude Agent SDK</li><li>Sub-agents</li><li>Skills</li><li>Cron</li><li>GitHub Actions</li></ul>
+            <a class="pin-link" href="https://github.com/Je-yah/my-ai-agents" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+            <a class="pin-link" href="https://github.com/Je-yah/my-agents-skills" target="_blank" rel="noreferrer">View skill library ↗</a>
           </div>
         </article>
 
@@ -144,23 +149,11 @@
             <p>The comparison itself only needed BD-Rate and PSNR numbers. I added a fifth stage — automated result visualization — so the trade-off could be read at a glance instead of parsed from raw logs.</p>
           </div>
           <ul><li>Python</li><li>FFmpeg</li><li>VTM</li><li>BD-Rate</li><li>PSNR</li></ul>
-          <a class="pin-link" href="https://github.com/EunHye-03/video-codec-analysis" target="_blank" rel="noreferrer">View on GitHub ↗</a>
-        </article>
-
-        <article class="pin pin-data reveal" tabindex="0">
-          <div class="pin-topline"><span>04</span><span>AWARD · DATA</span></div>
-          <h3>Semiconductor<br>Yield Analysis</h3>
-          <p class="pin-role">Data Station Academy · 2024</p>
-          <p>Statistical root-cause analysis of process-stage defects, on a team of mostly semiconductor majors — I wasn't one of them.</p>
-          <div class="decision">
-            <span>DATA DECISION</span>
-            <p>Used T-tests and correlation analysis to pin down the variables driving defects, then fed them into a Random Forest model as key features.</p>
-          </div>
-          <ul><li>Python</li><li>pandas</li><li>T-test</li><li>Random Forest</li></ul>
+          <a class="pin-link" href="https://github.com/Je-yah/video-codec-analysis" target="_blank" rel="noreferrer">View on GitHub ↗</a>
         </article>
 
         <article class="pin pin-blue reveal" tabindex="0">
-          <div class="pin-topline"><span>05</span><span>SOLO BUILD</span></div>
+          <div class="pin-topline"><span>04</span><span>SOLO BUILD</span></div>
           <h3>Hierar-Do</h3>
           <p class="pin-role">AI hierarchical to-do service</p>
           <p>A four-stage pipeline turns monthly goals into weekly milestones and daily actions. Grew out of a weekly to-do habit → a hierarchy prototype → this product.</p>
@@ -169,11 +162,11 @@
             <p>Restricted LLM calls to parse and decompose; scheduling stays deterministic for lower cost and predictable output.</p>
           </div>
           <ul><li>FastAPI</li><li>LangGraph</li><li>Docker</li><li>pytest</li></ul>
-          <a class="pin-link" href="https://github.com/Je-hye/Hierar-Do" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+          <a class="pin-link" href="https://github.com/Je-yah/Hierar-Do" target="_blank" rel="noreferrer">View on GitHub ↗</a>
         </article>
 
         <article class="pin pin-light reveal" tabindex="0">
-          <div class="pin-topline"><span>06</span><span>AWARD</span></div>
+          <div class="pin-topline"><span>05</span><span>AWARD</span></div>
           <h3>KNU MLA</h3>
           <p class="pin-role">Team lead + Backend · team of 2</p>
           <p>A multilingual assistant with internal terminology lookup, LLM fallback, and a self-growing knowledge base.</p>
@@ -182,32 +175,36 @@
             <p>Designed a hybrid-search, self-growing knowledge base so the assistant could answer KNU-specific terminology precisely instead of guessing from the base LLM, then built the FastAPI backend and REST API around it.</p>
           </div>
           <ul><li>FastAPI</li><li>GPT-4o</li><li>JWT</li><li>SMTP</li></ul>
-          <a class="pin-link" href="https://github.com/Je-hye/knu-mla" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+          <a class="pin-link" href="https://github.com/Je-yah/knu-mla" target="_blank" rel="noreferrer">View on GitHub ↗</a>
         </article>
 
-        <article class="pin pin-acid reveal" tabindex="0">
-          <div class="pin-topline"><span>07</span><span>SKILL LIBRARY</span></div>
-          <h3>Custom Agent Skills</h3>
-          <p class="pin-role">Reusable Claude Code skills</p>
-          <p>Skills I built for myself and reuse across projects — not one-off prompts, but versioned, hardened tools with their own spec.</p>
+        <article class="pin pin-social reveal" tabindex="0">
+          <div class="pin-topline"><span>06</span><span>SEP 2026 · SOLO · DEPLOYED</span></div>
+          <h3>agent-instagram</h3>
+          <p class="pin-role">Multi-agent social simulation</p>
+          <p>Randomly generated agents each run an Instagram-style account. They post, follow, like, and comment, and their tastes drift as they read one another's feeds. It is an openly-AI art project, so anything published outside the simulation is labeled as an agent's post.</p>
           <div class="decision">
-            <span>DEV-LOOP</span>
-            <p>Runs a full feature end to end — pre-mortem risk review, spec, TDD implementation, code review, QA, PR — with persisted state so any step can resume after an interruption.</p>
+            <span>SYSTEM DECISION</span>
+            <p>Likes, comments, and unfollows come from a deterministic resonance score (interests 50%, aesthetic 30%, personality 20%) instead of an LLM call. The LLM is only used where text or images are actually generated.</p>
           </div>
           <div class="decision">
-            <span>ROLE-BASED-PARALLEL-REVIEW</span>
-            <p>Defines 3–5 independent expert roles and dispatches them as separate parallel reviewers instead of one sequential voice, then surfaces where they actually disagree before synthesizing — a review with no conflicts usually means the roles weren't independent.</p>
+            <span>BOUNDED EVOLUTION</span>
+            <p>An agent's interests change only after accumulated influence crosses a threshold. Each change is clamped to ±20% of the previous weight and logged before and after, and an unparseable model reply leaves the agent as it was.</p>
           </div>
           <div class="decision">
-            <span>LOGIC-REVIEW</span>
-            <p>Audits a plan for internal consistency, hidden assumptions, and the strongest counter-arguments before I commit to it — never a single "looks good."</p>
+            <span>QUALITY GATE</span>
+            <p>Only posts scoring 0.7 or higher on caption naturalness, persona consistency, and image-caption fit reach the real Instagram bridge. A failed scoring call counts as zero, so nothing is published by default.</p>
           </div>
           <div class="decision">
-            <span>PAPER-REVIEW</span>
-            <p>Walks a research paper through abstract → method → experiments → limitations against a fixed template, so nothing gets skimmed.</p>
+            <span>SIBLING CONCEPT</span>
+            <p>emotion-agents runs the same idea with fixed personas instead of random ones. Six accounts each personify one emotion (anxiety, excitement, ennui, longing, calm, rage), and an affinity table shapes who reacts to whom. A React feed follows each tick live over WebSocket.</p>
           </div>
-          <ul><li>Claude Agent SDK</li><li>Skills</li></ul>
-          <a class="pin-link" href="https://github.com/Je-hye/my-agents-skills" target="_blank" rel="noreferrer">View skill library ↗</a>
+          <ul><li>FastAPI</li><li>Claude API</li><li>SQLite</li><li>APScheduler</li><li>Fly.io</li></ul>
+          <div class="pin-links">
+            <a class="pin-link" href="https://github.com/Je-yah/agent-instagram" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+            <a class="pin-link" href="https://je-hye-agent-instagram.fly.dev" target="_blank" rel="noreferrer">Live demo ↗</a>
+            <a class="pin-link" href="https://github.com/Je-yah/emotion-agents" target="_blank" rel="noreferrer">emotion-agents ↗</a>
+          </div>
         </article>
       </div>
     </section>
@@ -408,8 +405,8 @@
     <h2>Contact.</h2>
     <div class="footer-links">
       <a href="mailto:mgs10204@gmail.com">mgs10204@gmail.com ↗</a>
-      <a href="https://github.com/Je-hye" target="_blank" rel="noreferrer">GitHub ↗</a>
-      <a href="https://linkedin.com/in/jehye" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      <a href="https://github.com/Je-yah" target="_blank" rel="noreferrer">GitHub ↗</a>
+      <a href="https://linkedin.com/in/je-yah" target="_blank" rel="noreferrer">LinkedIn ↗</a>
       <a href="https://mgs10204.tistory.com" target="_blank" rel="noreferrer">Notes ↗</a>
     </div>
     <div class="footer-bottom"><span>EUNHYE JEONG © 2026</span><span>DAEGU, SOUTH KOREA</span></div>

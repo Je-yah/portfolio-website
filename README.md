@@ -54,4 +54,4 @@ openai deploy
 
 ## Contact
 
-[GitHub](https://github.com/Je-hye) · [LinkedIn](https://linkedin.com/in/jehye) · [Notes](https://mgs10204.tistory.com) · mgs10204@gmail.com
+[GitHub](https://github.com/Je-yah) · [LinkedIn](https://linkedin.com/in/je-yah) · [Notes](https://mgs10204.tistory.com) · mgs10204@gmail.com
